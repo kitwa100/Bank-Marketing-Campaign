@@ -1,4 +1,4 @@
-<img width="800" height="600" alt="finacial_hist" src="https://github.com/user-attachments/assets/c5a6fa26-47ff-4c96-843f-23476d2bddce" /># Bank-Marketing-Campaign
+# Bank-Marketing-Campaign
 
 ### Table of content
 - [Project overview](#Project-overview)
