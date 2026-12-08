@@ -43,19 +43,9 @@ This dataset captures the outcomes of direct marketing campaigns conducted by a 
 
 ### Insights 
 #### call campaign conversion
-- Call Duration (Left):
-	• Successful conversions (yes, red) have a noticeably higher median duration (~440 seconds) and a wider interquartile range (~250–750 seconds) than unsuccessful calls (no, blue, median ~180 seconds).
-	• Caveat for modeling: Call duration is only known after a call ends, so while it shows strong correlation, it should generally be excluded when building predictive models meant to score leads before dialing.
-- Past Outcome (Center):
-	• Customers whose previous campaign outcome was success convert at a much higher rate (~64% yes vs. ~36% no) than any other group.
-	• Leads with unknown (~9% yes), failure (~13% yes), or other (~19% yes) past outcomes overwhelmingly result in non-conversion.
-- Success Rate by Contact Type (Right):
-	• Cellular (~14.0% yes) and telephone (~15.0% yes) channels perform nearly identically and outperform unknown contact methods (~5.0% yes) by roughly 3x.
-
-Chart Design & Clarity Note
-
-- Color Inversion Alert: In the first two charts (Call Duration and Past Outcome), blue = no and red = yes. In the third chart (Success Rate), the color mapping flips so red = no and blue = yes.
-- Because all three legends stack together at the bottom, readers can easily misread the third chart as having an 85%–95% success rate rather than an 85%–95% failure rate. Standardizing the color_discrete_map={'no': ..., 'yes': ...} across all three Plotly traces and setting showlegend=False on two of them will eliminate this confusion.
+- Call Duration: Longer conversations strongly correlate with conversion. The median duration for successful calls ("yes") is roughly double to triple that of unsuccessful calls ("no"), with a much higher interquartile range. (Note: Because duration is only known after a call ends, this is an explanatory metric rather than a pre-call predictive feature).
+- Past Outcome: Previous positive engagement is the strongest pre-call predictor. Customers with a prior "success" convert over 60% of the time, whereas those with "failure," "other," or "unknown" past outcomes fail over 80%–90% of the time.
+- Contact Channel (labeled "Success Rate"): Known communication channels outperform unknown ones. Cellular (14%) and telephone (15%) yield nearly triple the conversion rate of unknown channels (5%). (Note: The color legend flips in this third chart—red represents "no" and blue represents "yes," unlike the first two subplots).
 
 <img width="800" height="400" alt="sucess_rate" src="https://github.com/user-attachments/assets/2964b915-df50-42ec-9a35-6c63734b4e92" />
 
@@ -115,14 +105,13 @@ In stark contrast to current campaign volume, the variable previous (the number 
 
 <img width="948" height="500" alt="Imbalance" src="https://github.com/user-attachments/assets/4f42d29e-334d-412b-8d69-8dc8375f1614" />
 
-### Recommendations
+## Recommendations
 
-Actionable Recommendations
+##### call campaign conversion
+• Prioritize warm leads: Target customers with a previous "success" outcome first for the highest return on effort.
+• Audit data collection: Investigate why "unknown" contact types have a 95% failure rate and ensure valid phone numbers are captured before outreach.
+• Fix chart formatting: Standardize the color mapping across all three Plotly subplots so "yes" and "no" stay consistent, and rename the third subplot title to "Contact Type" for clarity.
 
-- Prioritize Warm Leads: Segment and prioritize customers with a "success" status from previous campaigns first, as they convert at over three times the rate of any other group.
-- Shift Budget Away from "Unknown" Channels: Focus outreach on verified cellular and telephone contacts. Audit data collection pipelines to capture valid phone numbers before launching campaigns, minimizing low-yield "unknown" contact attempts.
-- Train Agents on Engagement & Retention: Because longer calls strongly correlate with conversions, train agents to qualify leads quickly and focus on consultative selling rather than rushing through scripts. (Caveat: For predictive modeling, exclude Call Duration as a feature before a call happens, since duration is only known after the call ends and causes data leakage).
-- Fix Chart Legend Consistency: Standardize the color mapping across all three subplots so "yes" is consistently represented by a single color (e.g., green or blue) to prevent misinterpretation by stakeholders.
 
 
 
