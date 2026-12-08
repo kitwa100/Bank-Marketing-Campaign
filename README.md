@@ -49,6 +49,15 @@ This dataset captures the outcomes of direct marketing campaigns conducted by a 
 
 <img width="800" height="400" alt="sucess_rate" src="https://github.com/user-attachments/assets/2964b915-df50-42ec-9a35-6c63734b4e92" />
 
+##### customer Demographics
+- Job: Blue-collar, management, and technician have the highest overall counts (roughly 700–850+ for "no"), followed by admin. (~400) and services (~370). Across all categories, no far outnumbers yes.
+- Marital Status: Married makes up the largest group (around 2,500 "no" and ~300 "yes"), followed by single (~1,000 "no") and divorced (~450 "no").
+- Education: Secondary has the highest count (over 2,000 "no"), followed by tertiary (~1,150 "no"), primary (~600 "no"), and unknown (~150 "no").
+
+<img width="900" height="400" alt="demogra" src="https://github.com/user-attachments/assets/4743e73d-a642-4f50-8ca7-0a87869e8eac" />
+
+
+
 
 | **Demographics** |
 | --- |
@@ -112,9 +121,14 @@ In stark contrast to current campaign volume, the variable previous (the number 
 • Audit data collection: Investigate why "unknown" contact types have a 95% failure rate and ensure valid phone numbers are captured before outreach.
 • Fix chart formatting: Standardize the color mapping across all three Plotly subplots so "yes" and "no" stay consistent, and rename the third subplot title to "Contact Type" for clarity.
 
+##### demographic
 
+1. Normalize by Percentage: Because raw counts mask conversion efficiency in smaller groups (like students or retired), plot 100% stacked bar charts or conversion rate percentages to accurately rank segment performance.
+2. Address Class Imbalance: If using this data for predictive modeling, apply techniques like SMOTE, class weighting, or stratified sampling so the model does not default to predicting no.
+3. Clean Visualization Artifacts: Consolidate the duplicate legend entries (no/yes repeated three times) into a single shared legend in Plotly (showlegend=False on secondary traces) for a cleaner presentation.
 
-
+-
+-
 1. Target Previous Successes: Prioritize clients with a poutcome of "success" from past campaigns and recent prior contacts (pdays/previous) strongly signal a higher likelihood of subscription.
 Conversion rates spike significantly for individuals who previously engaged.
 2. Focus on Retirees and Students: Segment by job type; retirees and students show higher relative subscription rates to term deposits than blue-collar workers.
