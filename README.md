@@ -117,6 +117,15 @@ In stark contrast to current campaign volume, the variable previous (the number 
 
 ### Recommendations
 
+Actionable Recommendations
+
+- Prioritize Warm Leads: Segment and prioritize customers with a "success" status from previous campaigns first, as they convert at over three times the rate of any other group.
+- Shift Budget Away from "Unknown" Channels: Focus outreach on verified cellular and telephone contacts. Audit data collection pipelines to capture valid phone numbers before launching campaigns, minimizing low-yield "unknown" contact attempts.
+- Train Agents on Engagement & Retention: Because longer calls strongly correlate with conversions, train agents to qualify leads quickly and focus on consultative selling rather than rushing through scripts. (Caveat: For predictive modeling, exclude Call Duration as a feature before a call happens, since duration is only known after the call ends and causes data leakage).
+- Fix Chart Legend Consistency: Standardize the color mapping across all three subplots so "yes" is consistently represented by a single color (e.g., green or blue) to prevent misinterpretation by stakeholders.
+
+
+
 1. Target Previous Successes: Prioritize clients with a poutcome of "success" from past campaigns and recent prior contacts (pdays/previous) strongly signal a higher likelihood of subscription.
 Conversion rates spike significantly for individuals who previously engaged.
 2. Focus on Retirees and Students: Segment by job type; retirees and students show higher relative subscription rates to term deposits than blue-collar workers.
