@@ -42,6 +42,23 @@ This dataset captures the outcomes of direct marketing campaigns conducted by a 
 12. How predictive is past customer behavior on current campaign success?
 
 ### Insights 
+#### call campaign conversion
+- Call Duration (Left):
+	• Successful conversions (yes, red) have a noticeably higher median duration (~440 seconds) and a wider interquartile range (~250–750 seconds) than unsuccessful calls (no, blue, median ~180 seconds).
+	• Caveat for modeling: Call duration is only known after a call ends, so while it shows strong correlation, it should generally be excluded when building predictive models meant to score leads before dialing.
+- Past Outcome (Center):
+	• Customers whose previous campaign outcome was success convert at a much higher rate (~64% yes vs. ~36% no) than any other group.
+	• Leads with unknown (~9% yes), failure (~13% yes), or other (~19% yes) past outcomes overwhelmingly result in non-conversion.
+- Success Rate by Contact Type (Right):
+	• Cellular (~14.0% yes) and telephone (~15.0% yes) channels perform nearly identically and outperform unknown contact methods (~5.0% yes) by roughly 3x.
+
+Chart Design & Clarity Note
+
+- Color Inversion Alert: In the first two charts (Call Duration and Past Outcome), blue = no and red = yes. In the third chart (Success Rate), the color mapping flips so red = no and blue = yes.
+- Because all three legends stack together at the bottom, readers can easily misread the third chart as having an 85%–95% success rate rather than an 85%–95% failure rate. Standardizing the color_discrete_map={'no': ..., 'yes': ...} across all three Plotly traces and setting showlegend=False on two of them will eliminate this confusion.
+
+<img width="800" height="400" alt="sucess_rate" src="https://github.com/user-attachments/assets/2964b915-df50-42ec-9a35-6c63734b4e92" />
+
 
 | **Demographics** |
 | --- |
