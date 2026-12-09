@@ -66,16 +66,22 @@ This dataset captures the outcomes of direct marketing campaigns conducted by a 
 
 <img width="800" height="600" alt="finacial_hist" src="https://github.com/user-attachments/assets/8741e109-b617-4900-833b-ee6eed725ad8" />
 
+##### Campaign & Contact Details
+
+- Previous Campaign Outcome (POutcome): Contacts with a prior success convert at over 60%, making them the most valuable audience segment. By contrast, previous failures, unknown outcomes, and "other" categories convert at under 20%.
+- Seasonality ((y) Rate by Month): Conversion rates peak sharply during December (45.0%), March (42.9%), and September (32.7%). May shows the lowest performance at 6.7% (and October has no recorded data).
+- Contact Method (contact sucess rate): Telephone (15.0%) and cellular (14.0%) perform nearly identically, whereas contacts with an unknown communication method drop significantly to 5.0%.
+- Timing by Day of Month ((y) Rate by Day): Conversion rates fluctuate heavily across the month, hitting notable spikes on the 1st (~38%) and 10th (~28%), with smaller peaks around days 22 and 24.
+
+<img width="800" height="800" alt="camp_cont" src="https://github.com/user-attachments/assets/a6140bf6-f5c3-4b29-b17a-ce06d469e52c" />
 
 
-| **Campaign & Contact Details** |
+##### Fatigue and Familiarity
+- Client Fatigue' (Top Left): As contact frequency increases toward 15 attempts, the refusal rate (blue line) steadily climbs from ~87% to 100%, while the conversion rate (red line) trends downward from ~14% to 0%. A brief rebound in conversion (~11%) happens around 13 contacts before dropping completely.
+- Fatigue Effect (Top Right): Performance is highest during the 1st contact (~13.8) and 4th contact (~13.3), with a sharp dip at the 5th contact (~5.4). After the 6th attempt (~10.4), the metric declines consistently down to ~3.8 at 10+ contacts.
+- Familiarity Effect (Bottom Left): Prior familiarity significantly improves results compared to zero prior contact (9.1%), peaking at 4 prior interactions (32.1%) before declining at 5+ interactions (24.7%).
 
-### Fatigue and Familiarity
 
-### Combating Class Imbalance
-
--
--
 ## Recommendations
 
 ##### call campaign conversion
@@ -95,4 +101,13 @@ This dataset captures the outcomes of direct marketing campaigns conducted by a 
 - Align Offers with Average Balance. The top-left chart indicates that subscribers (yes) hold a slightly higher average yearly balance metric (53 vs. 47 for non-subscribers), suggesting that liquidity is a positive predictor of subscription.
 
 
+##### Campaign & Contact Details
+
+1. Prioritize Retargeting: Allocate your primary budget and immediate outreach to contacts marked as a previous success.
+2. Focus on Known Channels: Filter out leads with an unknown contact type, as their 5% conversion rate offers poor ROI compared to direct phone outreach.
+3. Align Campaigns with Peak Windows: Schedule major campaign pushes around March, September, and December, and test front-loading outreach at the start of the month (Days 1–10).
+
+##### Fatigue and Familiarity
+- Cap outreach attempts: Stop routine campaigns after 4 to 6 contacts (or around 4 prior interactions), as pushing toward 10–15 attempts yields near-total refusal and wasted effort.
+- Leverage warm leads: Prioritize clients with 1 to 4 prior interactions (especially at the 4-interaction mark, where results more than triple compared to cold contacts).
 
