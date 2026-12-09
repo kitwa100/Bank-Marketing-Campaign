@@ -60,11 +60,11 @@ This dataset captures the outcomes of direct marketing campaigns conducted by a 
 - Debt Burden Suppresses Conversion. Customers without existing debt obligations convert at roughly double the rate of borrowers—15.34% vs. 8.60% for housing loans, and 12.48% vs. 6.22% for personal loans.
 - Highest-Yield Target Segment. Debt-free customers with higher yearly balances represent the strongest target audience for term deposit campaigns.
 - Data Anomaly Note. The Credit Default subplot displays identical counts (3352, 478, 648, 43) to the personal Loan subplot. In the standard 4,521-row dataset, credit defaults are typically much rarer (~76 cases), indicating the default chart may be referencing the loan column in the underlying plotting code.
-• Debt reduces conversion rates. Clients without a housing loan convert at 15.34% compared to 8.60% for those with a housing loan. Similarly, clients without a personal loan convert at nearly double the rate (12.48% vs. 6.22%) of those carrying personal debt.
-• Higher balances align with positive outcomes. In the Average Yearly Balance chart, clients in the yes group show a higher value (53) than those in the no group (47), representing either percentage share or normalized average balance.
-• Charting & data anomalies.
-	• The Credit Default chart displays the exact same values (3352, 478, 648, 43) as the Personal Loan chart, indicating a likely copy-paste or variable-mapping bug when the visualization was generated.
-	• The legend at the bottom shows repeated unlabelled no and yes entries because separate legend items were rendered for each subplot rather than grouped into a single unified legend.
+- Debt reduces conversion rates. Clients without a housing loan convert at 15.34% compared to 8.60% for those with a housing loan. Similarly, clients without a personal loan convert at nearly double the rate (12.48% vs. 6.22%) of those carrying personal debt.
+- Higher balances align with positive outcomes. In the Average Yearly Balance chart, clients in the yes group show a higher value (53) than those in the no group (47), representing either percentage share or normalized average balance.
+- Charting & data anomalies.
+  - The Credit Default chart displays the exact same values (3352, 478, 648, 43) as the Personal Loan chart, indicating a likely copy-paste or variable-mapping bug when the visualization was generated.
+	- The legend at the bottom shows repeated unlabelled no and yes entries because separate legend items were rendered for each subplot rather than grouped into a single unified legend.
 
 <img width="800" height="600" alt="finacial_hist" src="https://github.com/user-attachments/assets/8741e109-b617-4900-833b-ee6eed725ad8" />
 
@@ -81,9 +81,9 @@ This dataset captures the outcomes of direct marketing campaigns conducted by a 
 ## Recommendations
 
 ##### call campaign conversion
-• Prioritize warm leads: Target customers with a previous "success" outcome first for the highest return on effort.
-• Audit data collection: Investigate why "unknown" contact types have a 95% failure rate and ensure valid phone numbers are captured before outreach.
-• Fix chart formatting: Standardize the color mapping across all three Plotly subplots so "yes" and "no" stay consistent, and rename the third subplot title to "Contact Type" for clarity.
+- Prioritize warm leads: Target customers with a previous "success" outcome first for the highest return on effort.
+- Audit data collection: Investigate why "unknown" contact types have a 95% failure rate and ensure valid phone numbers are captured before outreach.
+- Fix chart formatting: Standardize the color mapping across all three Plotly subplots so "yes" and "no" stay consistent, and rename the third subplot title to "Contact Type" for clarity.
 
 ##### demographic
 
@@ -92,9 +92,9 @@ This dataset captures the outcomes of direct marketing campaigns conducted by a 
 3. Clean Visualization Artifacts: Consolidate the duplicate legend entries (no/yes repeated three times) into a single shared legend in Plotly (showlegend=False on secondary traces) for a cleaner presentation.
 
 ##### Financial History
-• Target Debt-Free Clients First. Clients without a Housing Loan convert at 15.34% (301 out of 1,962), which is nearly double the 8.60% conversion rate of clients who already hold a housing loan (220 out of 2,559).
-• Deprioritize Existing Personal Loan Holders. Clients without a Personal Loan convert at 12.48% (478 out of 3,830), compared to just 6.22% for those with a personal loan (43 out of 691). High existing debt obligations significantly reduce a client's appetite for term deposits.
-• Align Offers with Average Balance. The top-left chart indicates that subscribers (yes) hold a slightly higher average yearly balance metric (53 vs. 47 for non-subscribers), suggesting that liquidity is a positive predictor of subscription.
+- Target Debt-Free Clients First. Clients without a Housing Loan convert at 15.34% (301 out of 1,962), which is nearly double the 8.60% conversion rate of clients who already hold a housing loan (220 out of 2,559).
+- Deprioritize Existing Personal Loan Holders. Clients without a Personal Loan convert at 12.48% (478 out of 3,830), compared to just 6.22% for those with a personal loan (43 out of 691). High existing debt obligations significantly reduce a client's appetite for term deposits.
+- Align Offers with Average Balance. The top-left chart indicates that subscribers (yes) hold a slightly higher average yearly balance metric (53 vs. 47 for non-subscribers), suggesting that liquidity is a positive predictor of subscription.
 
 
 
