@@ -2,6 +2,7 @@
 
 ### Table of content
 - [Project overview](#Project-overview)
+- [Key Campaign Takeaways](#Key-Campaign-Takeaways)
 - [Data sources](#Data-sources)
 - [Tools](#Tools)
 - [Data cleaning](#Data-cleaning)
@@ -11,6 +12,12 @@
 
 ### Project overview
 This dataset captures the outcomes of direct marketing campaigns conducted by a Portuguese banking institution. it is related with direct marketing campaigns (phone calls) of a Portuguese banking institution. The classification goal is to predict if the client will subscribe a term deposit (variable y). This is to find the best strategy to improve for the next marketing campaign .
+
+
+### Key Campaign Takeaways
+
+- Optimal Call Cap: Contacts 1 through 4 yield the highest conversion efficiency (~10%–14%). Pushing beyond 4 calls within the same campaign triggers severe client fatigue.
+- Warm Lead Advantage: Clients previously contacted across past campaigns convert at 2x to 3.5x the rate of cold prospects (peaking at 32.1% for 4 prior contacts), though effectiveness dips slightly at 5+ (24.7%).
 
 ### Data sources
 
