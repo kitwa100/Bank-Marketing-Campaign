@@ -57,9 +57,7 @@ This dataset captures the outcomes of direct marketing campaigns conducted by a 
 <img width="900" height="400" alt="demogra" src="https://github.com/user-attachments/assets/4743e73d-a642-4f50-8ca7-0a87869e8eac" />
 
 ##### Financial History
-- Debt Burden Suppresses Conversion. Customers without existing debt obligations convert at roughly double the rate of borrowers—15.34% vs. 8.60% for housing loans, and 12.48% vs. 6.22% for personal loans.
-- Highest-Yield Target Segment. Debt-free customers with higher yearly balances represent the strongest target audience for term deposit campaigns.
-- Data Anomaly Note. The Credit Default subplot displays identical counts (3352, 478, 648, 43) to the personal Loan subplot. In the standard 4,521-row dataset, credit defaults are typically much rarer (~76 cases), indicating the default chart may be referencing the loan column in the underlying plotting code.
+
 - Debt reduces conversion rates. Clients without a housing loan convert at 15.34% compared to 8.60% for those with a housing loan. Similarly, clients without a personal loan convert at nearly double the rate (12.48% vs. 6.22%) of those carrying personal debt.
 - Higher balances align with positive outcomes. In the Average Yearly Balance chart, clients in the yes group show a higher value (53) than those in the no group (47), representing either percentage share or normalized average balance.
 - Charting & data anomalies.
