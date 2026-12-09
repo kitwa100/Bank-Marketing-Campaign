@@ -81,6 +81,8 @@ This dataset captures the outcomes of direct marketing campaigns conducted by a 
 - Fatigue Effect (Top Right): Performance is highest during the 1st contact (~13.8) and 4th contact (~13.3), with a sharp dip at the 5th contact (~5.4). After the 6th attempt (~10.4), the metric declines consistently down to ~3.8 at 10+ contacts.
 - Familiarity Effect (Bottom Left): Prior familiarity significantly improves results compared to zero prior contact (9.1%), peaking at 4 prior interactions (32.1%) before declining at 5+ interactions (24.7%).
 
+<img width="800" height="800" alt="fatig_famil" src="https://github.com/user-attachments/assets/9ac06e31-861c-4256-8379-dff9ff847847" />
+
 
 ## Recommendations
 
